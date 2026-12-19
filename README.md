@@ -14,7 +14,7 @@ I learn by building. I make web apps and small AI tools, and I like turning roug
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Rust](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ---
 
@@ -27,7 +27,7 @@ Full-stack car rental platform with [booking, authentication, admin features].
 
 ### 🎓 [GPA & CGPA Calculator](https://github.com/YOUR-USERNAME/REPO-NAME)
 A calculator built for NIT students to track semester and cumulative GPA.
-**Stack:** React.js · [Live demo](#)
+**Stack:** React.js · [Live demo](https://nit-gradecalc.vercel.app/)
 
 ---
 
