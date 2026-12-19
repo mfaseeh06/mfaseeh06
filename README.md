@@ -4,8 +4,6 @@
 
 I learn by building. I make web apps and small AI tools, and I like turning rough ideas into products people can actually use.
 
-I'm currently looking for **[internship / junior developer]** opportunities in **[frontend / full-stack / AI]**.
-
 ---
 
 ## 🛠 Tech Stack
@@ -16,7 +14,7 @@ I'm currently looking for **[internship / junior developer]** opportunities in *
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Rust](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ---
 
@@ -24,33 +22,26 @@ I'm currently looking for **[internship / junior developer]** opportunities in *
 
 ### 🚗 [Car Rental Web App](https://github.com/YOUR-USERNAME/REPO-NAME)
 Full-stack car rental platform with [booking, authentication, admin features].
-**Stack:** React.js, Supabase · [Live demo](#)
+**Stack:** React.js, Supabase · [Live demo](https://crescentrentacar.com/)
 
-### 🤖 [AI Meeting Summarizer](https://github.com/YOUR-USERNAME/REPO-NAME)
-Takes a meeting transcript and generates a file highlighting the key points discussed.
-**Stack:** Python, [AI model/library used] · [Demo video](#)
 
 ### 🎓 [GPA & CGPA Calculator](https://github.com/YOUR-USERNAME/REPO-NAME)
 A calculator built for NIT students to track semester and cumulative GPA.
 **Stack:** React.js · [Live demo](#)
-
-### 🔁 [Loopback](https://github.com/YOUR-USERNAME/REPO-NAME)
-[One-line description of what Loopback does.]
-**Stack:** [tech used] · [Link](#)
 
 ---
 
 ## 📚 Currently
 
 - 🎓 Studying Computer Science and Engineering at NIT
-- 🔨 Working on [current project or skill you're learning]
-- 🌱 Learning [e.g. TypeScript, Node.js, system design]
+- 🔨 Working on ideas
+- 🌱 Learning Backend Engineering
 
 ---
 
 ## 📫 Let's Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-URL)
+- 💼 [LinkedIn](https://www.linkedin.com/in/muhammad-faseeh)
 - 📧 itxmuhammadfaseeh2003@gmail.com
 - 🌐 [Portfolio](#) *(coming soon)*
 
