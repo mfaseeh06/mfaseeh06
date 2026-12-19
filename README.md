@@ -20,14 +20,19 @@ I learn by building. I make web apps and small AI tools, and I like turning roug
 
 ## 🚀 Featured Projects
 
-### 🚗 [Car Rental Web App](https://github.com/YOUR-USERNAME/REPO-NAME)
+### [Car Rental Web App](https://github.com/YOUR-USERNAME/REPO-NAME)
 Full-stack car rental platform with [booking, authentication, admin features].
 **Stack:** React.js, Supabase · [Live demo](https://crescentrentacar.com/)
 
 
-### 🎓 [GPA & CGPA Calculator](https://github.com/YOUR-USERNAME/REPO-NAME)
+### [GPA & CGPA Calculator](https://github.com/YOUR-USERNAME/REPO-NAME)
 A calculator built for NIT students to track semester and cumulative GPA.
 **Stack:** React.js · [Live demo](https://nit-gradecalc.vercel.app/)
+
+### [Local Share](https://github.com/YOUR-USERNAME/REPO-NAME)
+Windows hosts the sharing service and the phone website. Windows React calls Rust through Tauri's native command bridge. Phone React reaches the same Rust sharing service through the Axum HTTP server. The PC owns transfer state, file reads and writes, and history.
+**Stack:** RUST, React.js, NSIS, Node · [Live demo](https://local-share-downloads.vercel.app/)
+
 
 ---
 
