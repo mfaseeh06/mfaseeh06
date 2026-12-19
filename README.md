@@ -47,4 +47,4 @@ A calculator built for NIT students to track semester and cumulative GPA.
 
 ---
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=mfaseeh06&show_icons=true&hide_border=true)
